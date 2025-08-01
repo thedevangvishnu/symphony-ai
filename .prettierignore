@@ -1,0 +1,8 @@
+node_modules
+dist
+build
+
+apps/**/dist
+packages/**/dist
+
+pnpm-lock.yaml
