@@ -6,7 +6,10 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "backend:add": "pnpm add --filter ./apps/backend",
-    "frontend:add": "pnpm add --filter ./apps/frontend"
+    "frontend:add": "pnpm add --filter ./apps/frontend",
+    "ui:add": "pnpm add --filter ./packages/ui",
+    "ui:add:D": "pnpm add --filter ./packages/ui -D",
+    "ui:add:peer": "pnpm add --filter ./packages/ui --save-peer"
   },
   "keywords": [],
   "author": "",
