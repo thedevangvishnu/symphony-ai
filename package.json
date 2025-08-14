@@ -6,6 +6,7 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "backend:add": "pnpm add --filter ./apps/backend",
+    "backend:add:D": "pnpm add --filter ./apps/backend -D",
     "frontend:add": "pnpm add --filter ./apps/frontend",
     "ui:add": "pnpm add --filter ./packages/ui",
     "ui:add:D": "pnpm add --filter ./packages/ui -D",
